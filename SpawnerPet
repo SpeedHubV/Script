@@ -128,7 +128,7 @@ coroutine.wrap(function()
     percentageLabel.Text = "100%"
     progressFill.Size = UDim2.new(1, 0, 1, 0)
     timeLabel.Text = "Time remaining: 00:00"
-    loadingLabel.Text = "Loading complete!"
+    loadingLabel.Text = "mag hintay ka king ina mo"
     
     -- Disable blur after loading
     blurEffect.Size = 0
